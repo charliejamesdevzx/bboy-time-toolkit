@@ -1,0 +1,44 @@
+{
+  "name": "bboy-time-toolkit",
+  "version": "1.0.0",
+  "description": "Convert timestamps and time zones locally, including daylight-saving gaps and overlaps.",
+  "keywords": [
+    "timestamp",
+    "timezone",
+    "unix-time",
+    "date",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "CHARLIE JAMES",
+  "type": "module",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charliejamesdevzx/bboy-time-toolkit.git"
+  },
+  "bugs": "https://github.com/charliejamesdevzx/bboy-time-toolkit/issues",
+  "bin": {
+    "bboy-time-toolkit": "bin/cli.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "biome check --error-on-warnings .",
+    "format": "biome check --write .",
+    "typecheck": "tsc",
+    "test": "node --test 'test/**/*.test.js'",
+    "check": "npm run lint && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
+  }
+}
